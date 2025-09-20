@@ -1,0 +1,26 @@
+<%- include('../partials/header') %>
+    <h2>Add New Product</h2>
+    <form action="/products" method="POST">
+        <div class="form-group">
+            <label>Name</label>
+            <input type="text" name="name" class="form-control" required>
+        </div>
+        <div class="form-group">
+            <label>Price</label>
+            <input type="number" name="price" class="form-control" required>
+        </div>
+        <div class="form-group">
+            <label>Quantity</label>
+            <input type="number" name="quantity" class="form-control" required>
+        </div>
+        <div class="form-group">
+            <label>Supplier</label>
+            <select name="supplierId" class="form-control" required>
+      <% suppliers.forEach(supplier => { %>
+        <option value="<%= supplier._id %>"><%= supplier.name %></option>
+      <% }) %>
+    </select>
+        </div>
+        <button type="submit" class="btn btn-success">Create</button>
+    </form>
+    <%- include('../partials/footer') %>

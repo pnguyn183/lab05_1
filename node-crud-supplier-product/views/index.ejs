@@ -1,0 +1,30 @@
+<%- include('partials/header') %>
+
+    <div class="text-center">
+        <h1 class="display-5">Trang chủ CRUD</h1>
+        <p class="lead">Quản lý nhà cung cấp và sản phẩm</p>
+    </div>
+
+    <div class="row justify-content-center mt-4">
+        <div class="col-md-5">
+            <div class="card shadow border-primary mb-3">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Nhà Cung Cấp</h5>
+                    <p class="card-text">Quản lý danh sách nhà cung cấp</p>
+                    <a href="/suppliers" class="btn btn-primary">Xem</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-5">
+            <div class="card shadow border-success mb-3">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Sản Phẩm</h5>
+                    <p class="card-text">Quản lý danh sách sản phẩm</p>
+                    <a href="/products" class="btn btn-success">Xem</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <%- include('partials/footer') %>
